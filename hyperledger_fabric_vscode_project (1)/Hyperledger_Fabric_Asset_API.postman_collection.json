@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "Hyperledger Fabric Asset API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Asset",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"DEALERID\": \"D1001\",\n  \"MSISDN\": \"9876543210\",\n  \"MPIN\": \"1234\",\n  \"BALANCE\": 5000,\n  \"STATUS\": \"Active\",\n  \"TRANSAMOUNT\": 0,\n  \"TRANSTYPE\": \"Create\",\n  \"REMARKS\": \"Initial Deposit\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/assets",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "assets"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Read Asset",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/assets/asset1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "assets",
+            "asset1"
+          ]
+        }
+      }
+    }
+  ]
+}
